@@ -1,195 +1,50 @@
 <div align="center">
 
 <!-- Neon Header -->
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=120&text=%20Samyuktha%20M%20S%20&fontSize=52&fontColor=00e5ff&animation=twinkling&fontAlignY=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=120&text=Ragunath%20Apoorva&fontSize=52&fontColor=00e5ff&animation=twinkling&fontAlignY=50" width="100%" />
 
 <p>
-  <img src="https://img.shields.io/badge/Software_Developer-IBM-00e5ff?style=for-the-badge&labelColor=0d1117&color=0d1117&logo=ibm&logoColor=00e5ff" />
-  <img src="https://img.shields.io/badge/AI-Enthusiast-0d1117?style=for-the-badge&labelColor=0d1117&logo=codepen&logoColor=00e5ff" />
+  <img src="https://img.shields.io/badge/Aspiring-AI%2FML_Developer-00e5ff?style=for-the-badge&labelColor=0d1117&logo=tensorflow&logoColor=00e5ff" />
+  <img src="https://img.shields.io/badge/Open_Source-Contributor-0d1117?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=00e5ff" />
+  <img src="https://img.shields.io/badge/AI-Enthusiast-0d1117?style=for-the-badge&labelColor=0d1117&logo=python&logoColor=00e5ff" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
-
-<br/>
-
-<!-- Animated Snake -->
+<!-- GitHub Contributions Snake -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samyuktha-12/samyuktha-12/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samyuktha-12/samyuktha-12/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/samyuktha-12/samyuktha-12/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ragunathapoorva/Ragunathapoorva/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ragunathapoorva/Ragunathapoorva/output/github-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Ragunathapoorva/Ragunathapoorva/output/github-snake-dark.svg" />
 </picture>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 </div>
 
 ---
-
 
 ### `> cat about_me.txt`
 
 ```js
-const samyuktha = {
-    role: "Software Developer",
-    company: "IBM",
-    code: ["JavaScript", "TypeScript", "Python"],
-    askMeAbout: ["web dev", "tech", "open source"],
+const ragunathApoorva = {
+    roles: [
+        "Aspiring AI/ML Developer",
+        "Open Source Contributor",
+        "Software Developer"
+    ],
+    code: ["Python", "JavaScript", "TypeScript"],
+    interests: [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Deep Learning",
+        "Web Development",
+        "Open Source"
+    ],
     technologies: {
-        frontEnd: {
-            js: ["React", "Angular"],
-            css: ["SCSS", "Tailwind"]
-        },
-        backEnd: {
-            js: ["Node.js"],
-            python: ["Flask"]
-        },
-        tools: ["Git", "Docker", "VS Code"]
+        aiMl: ["TensorFlow", "PyTorch", "Scikit-learn", "Pandas", "NumPy"],
+        frontEnd: ["React", "Angular", "SCSS", "Tailwind"],
+        backEnd: ["Node.js", "Flask"],
+        tools: ["Git", "GitHub", "Docker", "VS Code", "Linux"]
     },
-    currentFocus: "Building scalable web applications",
-    funFact: "There are two ways to write error-free programs; only the third one works."
+    currentFocus: "Building AI/ML solutions and scalable applications",
+    funFact: "The best way to learn is to build, break, and improve."
 };
-```
-
-<br clear="both"/>
-
----
-
-<div align="center">
-
-### `> ls ./tech_stack/`
-
-<br/>
-
-<!-- Custom Skill Icons Grid -->
-<table>
-<tr>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
-<br/><sub><b>React</b></sub>
-<br/>
-<img src="https://img.shields.io/badge/━━━━━━━━━━-00e5ff?style=flat-square" />
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=angular" width="48" height="48" alt="Angular" />
-<br/><sub><b>Angular</b></sub>
-<br/>
-<img src="https://img.shields.io/badge/━━━━━━━━━-dd0031?style=flat-square" />
-</td>
-<img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" />
-<br/><sub><b>Python</b></sub>
-<br/>
-<img src="https://img.shields.io/badge/━━━━━━━━━━-3776ab?style=flat-square" />
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
-<br/><sub><b>JavaScript</b></sub>
-<br/>
-<img src="https://img.shields.io/badge/━━━━━━━━━━-f7df1e?style=flat-square" />
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" />
-<br/><sub><b>TypeScript</b></sub>
-<br/>
-<img src="https://img.shields.io/badge/━━━━━━━━━-007acc?style=flat-square" />
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=scss" width="48" height="48" alt="SCSS" />
-<br/><sub><b>SCSS</b></sub>
-<br/>
-<img src="https://img.shields.io/badge/━━━━━━━━-cc6699?style=flat-square" />
-</td>
-</tr>
-<tr>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
-<br/><sub><b>Git</b></sub>
-<br/>
-<img src="https://img.shields.io/badge/━━━━━━━━━-f05032?style=flat-square" />
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" />
-<br/><sub><b>VS Code</b></sub>
-<br/>
-<img src="https://img.shields.io/badge/━━━━━━━━━━-007acc?style=flat-square" />
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" />
-<br/><sub><b>Docker</b></sub>
-<br/>
-<img src="https://img.shields.io/badge/━━━━━━━-2496ed?style=flat-square" />
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
-<br/><sub><b>Linux</b></sub>
-<br/>
-<img src="https://img.shields.io/badge/━━━━━━━-fcc624?style=flat-square" />
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-<div align="center">
-
-### `> neofetch --stats`
-
-<br/>
-
-<!-- GitHub Stats -->
-<p>
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=samyuktha-12&show_icons=true&theme=transparent&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9&icon_color=a855f7&hide_border=true&border_radius=15&ring_color=a855f7" />
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=samyuktha-12&layout=compact&theme=transparent&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9&hide_border=true&border_radius=15" />
-</p>
-
-<br/><br/>
-
-<!-- Streak Stats -->
-<a href="https://github.com/samyuktha-12">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=samyuktha-12&theme=transparent&background=0d1117&ring=00e5ff&fire=a855f7&currStreakLabel=00e5ff&sideLabels=c9d1d9&sideNums=00e5ff&currStreakNum=c9d1d9&dates=555555&hide_border=true&border_radius=15" width="600" />
-</a>
-
-<br/><br/>
-
-<!-- Activity Graph -->
-<a href="https://github.com/samyuktha-12">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=samyuktha-12&bg_color=0d1117&color=00e5ff&line=a855f7&point=00e5ff&area=true&area_color=4B0082&hide_border=true&custom_title=Contribution%20Graph" width="95%" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### `> echo $CONNECT`
-
-<br/>
-
-<!-- Social Links -->
-<a href="https://linkedin.com/in/samyuktha-m-s">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=0d1117&labelColor=0d1117" />
-</a>
-&nbsp;&nbsp;
-<a href="mailto: ragunathsuresh2004@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white&color=0d1117&labelColor=0d1117" />
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/Ragunathapoorva">
-  <img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white&color=0d1117&labelColor=0d1117" />
-</a>
-
-<br/><br/>
-
-<!-- Profile Views -->
-<img src="https://komarev.com/ghpvc/?username=Ragunathapoorva&style=for-the-badge&color=00e5ff&labelColor=0d1117&label=PROFILE+VIEWS" />
-
-<br/><br/>
-
-> *"First, solve the problem. Then, write the code."* — John Johnson
-
-<br/>
-
-</div>
-
-<!-- Cyberpunk Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,30:16213e,60:1a1a2e,100:0d1117&height=120&section=footer" width="100%" />
