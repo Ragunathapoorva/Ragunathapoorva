@@ -97,6 +97,4 @@ const ragunathApoorva = {
   <img alt="" src="https://raw.githubusercontent.com/ANDROIDHASSAN/ANDROIDHASSAN/main/assets/divider-light.svg" width="100%">
 </picture>
 
-<table align="center" width="100%">
-<tr>
-<td width="50%" valign="top">
+
