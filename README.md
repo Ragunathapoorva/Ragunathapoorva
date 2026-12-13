@@ -66,3 +66,37 @@ const ragunathApoorva = {
 | AI & retrieval | LLM applications, RAG, LangChain, embeddings, pgvector, Qdrant |
 | Analytics | Power BI, Tableau, Matplotlib |
 | Engineering tools | Git, GitHub, Docker, Linux, n8n, Apache Airflow (fundamentals) |
+
+
+<p><b>🎙️ Voice AI</b></p>
+<img src="https://img.shields.io/badge/LiveKit%20Agents-1F1F1F?style=for-the-badge&logo=livekit&logoColor=white" alt="LiveKit Agents"/>
+<img src="https://img.shields.io/badge/Pipecat-0B0B0B?style=for-the-badge" alt="Pipecat"/>
+<img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" alt="WebRTC"/>
+<img src="https://img.shields.io/badge/Vapi-5A3FC0?style=for-the-badge" alt="Vapi"/>
+<img src="https://img.shields.io/badge/Sarvam%20AI-FF6A00?style=for-the-badge" alt="Sarvam AI"/>
+<img src="https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white" alt="ElevenLabs"/>
+<img src="https://img.shields.io/badge/Deepgram-13EF93?style=for-the-badge&logo=deepgram&logoColor=black" alt="Deepgram"/>
+<img src="https://img.shields.io/badge/sherpa--onnx-3FB950?style=for-the-badge" alt="sherpa-onnx"/>
+
+<p><b>🧠 ML &amp; LLMs</b></p>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX"/>
+<img src="https://img.shields.io/badge/llama.cpp-1F1F1F?style=for-the-badge" alt="llama.cpp"/>
+<img src="https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=for-the-badge" alt="Azure OpenAI"/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
+
+<p><b>⚙️ Engineering</b></p>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,ts,nodejs,docker,kubernetes,azure,aws,gcp&perline=8" /></a>
+<br><br>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=githubactions,linux,git,postgres,mongodb,react,nextjs,pytorch&perline=8" /></a>
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ANDROIDHASSAN/ANDROIDHASSAN/main/assets/divider-dark.svg">
+  <img alt="" src="https://raw.githubusercontent.com/ANDROIDHASSAN/ANDROIDHASSAN/main/assets/divider-light.svg" width="100%">
+</picture>
+
+<table align="center" width="100%">
+<tr>
+<td width="50%" valign="top">
