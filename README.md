@@ -48,8 +48,9 @@ const ragunathApoorva = {
     currentFocus: "Building AI/ML solutions and scalable applications",
     funFact: "The best way to learn is to build, break, and improve."
 };
-<div align="center">
 
+
+```
 ## Engineering toolkit
 
 <div align="center">
