@@ -49,3 +49,19 @@ const ragunathApoorva = {
     funFact: "The best way to learn is to build, break, and improve."
 };
 <div align="center">
+
+## Engineering toolkit
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,js,react,tailwind,postgres,mongodb,docker,git,github,linux&theme=dark" alt="Java, Spring, Python, FastAPI, JavaScript, React, Tailwind, PostgreSQL, MongoDB, Docker, Git, GitHub and Linux" />
+</div>
+
+| Area | Technologies |
+|---|---|
+| Languages | Java, Python, SQL, C, JavaScript |
+| Backend & APIs | Spring Boot, FastAPI, Node.js, REST, JPA |
+| Frontend | React, Tailwind CSS |
+| Data & persistence | PostgreSQL, MongoDB, Supabase, Pandas, NumPy |
+| AI & retrieval | LLM applications, RAG, LangChain, embeddings, pgvector, Qdrant |
+| Analytics | Power BI, Tableau, Matplotlib |
+| Engineering tools | Git, GitHub, Docker, Linux, n8n, Apache Airflow (fundamentals) |
