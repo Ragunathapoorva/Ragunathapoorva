@@ -10,7 +10,7 @@
 </p>
 
 <!-- GitHub Contributions Snake --> 
-![](https://komarev.com/ghpvc/?username=Ragunathapoorva&label=Profile2.3k)
+![](https://komarev.com/ghpvc/?username=Ragunathapoorva&label=Profile)
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ragunathapoorva/Ragunathapoorva/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ragunathapoorva/Ragunathapoorva/output/github-snake.svg" />
