@@ -97,5 +97,4 @@ const ragunathApoorva = {
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ANDROIDHASSAN/ANDROIDHASSAN/main/assets/divider-dark.svg">
   <img alt="" src="https://raw.githubusercontent.com/ANDROIDHASSAN/ANDROIDHASSAN/main/assets/divider-light.svg" width="100%">
 </picture>
-(https://komarev.com/ghpvc/?username=Ragunathapoorva&abbreviated=true)
 
