@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/AI-Enthusiast-0d1117?style=for-the-badge&labelColor=0d1117&logo=python&logoColor=00e5ff" />
 </p>
 
-<!-- GitHub Contributions Snake --> 
+
 ![](https://komarev.com/ghpvc/?username=Ragunathapoorva&label=Profile+Views)
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ragunathapoorva/Ragunathapoorva/output/github-snake-dark.svg" />
