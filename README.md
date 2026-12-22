@@ -85,13 +85,7 @@ const ragunathApoorva = {
 <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
 
 <p><b>⚙️ Engineering</b></p>
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,ts,nodejs,docker,kubernetes,azure,aws,gcp&perline=8" /></a>
-<br><br>
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=githubactions,linux,git,postgres,mongodb,react,nextjs,pytorch&perline=8" /></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,ts,nodejs,docker,kubernetes,azure,aws,gcp&perline=8" /></a> <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=githubactions,linux,git,postgres,mongodb,react,nextjs,pytorch&perline=8" /></a>
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ANDROIDHASSAN/ANDROIDHASSAN/main/assets/divider-dark.svg">
-  <img alt="" src="https://raw.githubusercontent.com/ANDROIDHASSAN/ANDROIDHASSAN/main/assets/divider-light.svg" width="100%">
-</picture>
 
