@@ -69,7 +69,8 @@ const ragunathApoorva = {
 | Engineering tools | Git, GitHub, Docker, Linux, n8n, Apache Airflow (fundamentals) |
 
 
-<p><b>🎙️ Voice AI</b></p>
+<p><b>🎙️ Voice AI</b></p> 
+<img>
 <img src="https://img.shields.io/badge/LiveKit%20Agents-1F1F1F?style=for-the-badge&logo=livekit&logoColor=white" alt="LiveKit Agents"/>
 <img src="https://img.shields.io/badge/Pipecat-0B0B0B?style=for-the-badge" alt="Pipecat"/>
 <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" alt="WebRTC"/>
@@ -78,7 +79,7 @@ const ragunathApoorva = {
 <img src="https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white" alt="ElevenLabs"/>
 <img src="https://img.shields.io/badge/Deepgram-13EF93?style=for-the-badge&logo=deepgram&logoColor=black" alt="Deepgram"/>
 <img src="https://img.shields.io/badge/sherpa--onnx-3FB950?style=for-the-badge" alt="sherpa-onnx"/>
-
+</img> 
 <p><b>🧠 ML &amp; LLMs</b></p>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
 <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
