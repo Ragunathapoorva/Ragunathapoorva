@@ -84,7 +84,7 @@ const ragunathApoorva = {
 <img src="https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=for-the-badge" alt="Azure OpenAI"/>
 <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
 
-<p><b>⚙️ Engineering</b></p>
+<p><b> Engineering</b></p>
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,ts,nodejs,docker,kubernetes,azure,aws,gcp&perline=8" /></a> <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=githubactions,linux,git,postgres,mongodb,react,nextjs,pytorch&perline=8" /></a>
 </div>
 
